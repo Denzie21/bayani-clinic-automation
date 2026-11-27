@@ -1,0 +1,38 @@
+{
+  "name": "bayani-clinic-automation",
+  "version": "1.0.0",
+  "description": "Automated clinic appointment reminders and SMS response processing using TypeScript and mock APIs.",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "typescript",
+    "nodejs",
+    "automation",
+    "sms",
+    "clinic",
+    "appointment-reminders"
+  ],
+  "author": "Dennis Aguilar",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/node": "^24.10.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

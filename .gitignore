@@ -1,0 +1,36 @@
+
+# Dependencies
+node_modules/
+
+# Compiled TypeScript output
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Runtime reminder and reply tracking
+data/processedReplies.json
+data/replyProcessingLog.json
+data/sentReminders.json
+
+# Temporary files
+*.tmp
+*.temp
+
+# Test coverage
+coverage/
+
+# Application logs
+logs/
+*.log
+npm-debug.log*
+
+# Editor configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
